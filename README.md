@@ -1,5 +1,7 @@
 # omaliga-agent-runtime-gateway-smoke-test
 
+Publicado y mantenido por [omaligam](https://github.com/omaligam).
+
 Skill para Claude Code.
 
 ## Instalación
